@@ -1,0 +1,9 @@
+# /Nation Dental Aesthetics Clinic/
+
+Canonical Origin: https://haseeb-demo.github.io/nation-dental-aesthetics-clinic
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/nation-dental-aesthetics-clinic/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/nation-dental-aesthetics-clinic/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/nation-dental-aesthetics-clinic/robots.txt): Crawler rules and permissions.
